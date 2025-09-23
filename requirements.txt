@@ -1,4 +1,15 @@
 streamlit
 opencv-python-headless
-pandas
 numpy
+pandas
+Pillow
+matplotlib
+imutils
+scipy
+bcrypt
+plotly
+requests
+streamlit-lottie
+streamlit-image-comparison
+pytesseract
+pdf2image
